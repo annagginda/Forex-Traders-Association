@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Forex Traders Association</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="../index.html">Forex Traders Association</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html"><i data-feather="home"></i><span>Home</span></a></li>
+                <li><a href="services.html"><i data-feather="briefcase"></i><span>Services</span></a></li>
+                <li><a href="about.html"><i data-feather="users"></i><span>About</span></a></li>
+                <li><a href="contact.html"><i data-feather="mail"></i><span>Contact</span></a></li>
+                <li><a href="login.html"><i data-feather="log-in"></i><span>Login</span></a></li>
+                <li><a href="register.html"><i data-feather="user-plus"></i><span>Register</span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="auth">
+            <div class="auth-form">
+                <h2>Register</h2>
+                <form id="register-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="cta-button">Register</button>
+                </form>
+                <p>Already have an account? <a href="login.html">Login here</a></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Forex Traders Association. All rights reserved. | Website by Annet Nagginda</p>
+    </footer>
+    <script src="../js/script.js"></script>
+    <script>
+        feather.replace()
+    </script>
+</body>
+</html>
